@@ -1,5 +1,7 @@
 # Fourth Pillar BaZi MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iambobbyxu-fourthpillar-bazi-mcp-68af46af/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iambobbyxu-fourthpillar-bazi-mcp-68af46af)
+
 A local Model Context Protocol server for BaZi (Four Pillars), true solar time and the 24 solar terms. A language model can easily use the wrong clock or change the year at Lunar New Year. Here the year changes when the Sun reaches 315° at Li Chun. On February 4, 2027, 01:45 UTC still gives Bing-Wu and 01:47 UTC gives Ding-Wei.
 
 Try the [free chart and AI prompt](https://fourthpillar.studio), [compare two charts](https://fourthpillar.studio/tools/bazi-compatibility) or [read about missing birth times](https://fourthpillar.studio/guides/bazi-without-birth-time).
