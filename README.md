@@ -6,20 +6,30 @@ Try the [free chart and AI prompt](https://fourthpillar.studio), [compare two ch
 
 ## Claude Desktop or Cursor
 
-Use Node.js 22.18 or newer with npm. Add this entry to your MCP client configuration (Claude Desktop configuration file or Cursor's mcp.json) and restart the client.
+Use Node.js 22.18 or newer with npm. Install the tagged release with its locked dependencies. This works with npm 12, which [disables Git dependencies by default](https://docs.npmjs.com/misc/config/). No change to your npm settings is needed.
+
+```sh
+git clone --depth 1 --branch v1.0.0 https://github.com/iambobbyxu/fourthpillar-bazi-mcp.git
+cd fourthpillar-bazi-mcp
+npm ci --ignore-scripts
+npm test
+node -p "JSON.stringify(require('node:path').resolve('server.js'))"
+```
+
+Copy the quoted path printed by the last command. Replace the quoted placeholder below with it, add the entry to your Claude Desktop configuration file or Cursor’s mcp.json, and restart your client.
 
 ```json
 {
   "mcpServers": {
     "fourthpillar": {
-      "command": "npx",
-      "args": ["-y", "github:iambobbyxu/fourthpillar-bazi-mcp#v1.0.0"]
+      "command": "node",
+      "args": ["ABSOLUTE_PATH_TO_SERVER_JS"]
     }
   }
 }
 ```
 
-For a locked install, clone the repository, run `npm ci --ignore-scripts` and `npm test`, then use `node` as the command with the absolute path of `server.js` as its only argument. Installation downloads dependencies. The stdio server runs locally without network requests or data storage. Your chat client may send inputs and outputs to its model provider.
+Installation downloads dependencies. The stdio server runs locally without network requests or data storage. Your chat client may send inputs and outputs to its model provider.
 
 ## Tools
 
