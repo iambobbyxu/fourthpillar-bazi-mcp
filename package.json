@@ -1,0 +1,24 @@
+{
+  "name": "fourthpillar-bazi-mcp",
+  "version": "1.0.0",
+  "description": "True Solar Time BaZi (Four Pillars) MCP server using VSOP87D astronomy with honest 3-pillar mode for unknown birth times",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "fourthpillar-bazi-mcp": "server.js"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "0.5.1",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "astronomia": "4.3.0",
+    "zod": "^4.0.0"
+  },
+  "homepage": "https://fourthpillar.studio"
+}
