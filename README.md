@@ -49,3 +49,9 @@ This returns Geng-Wu, Ren-Wu, Xin-Hai and Geng-Yin. Omit birthTime to get 3-pill
 The server uses the host time zone database for the specified region, VSOP87D Earth coordinates via astronomia for the Sun, and the equation of time plus longitude for apparent solar time. The solar clock is a local reading without a UTC suffix. Zi starts at 23:00 and the day changes at 00:00 apparent solar time. Other conventions can give different results. Solar term instants are numerical estimates. Milliseconds in the output indicate format, not observational accuracy.
 
 MIT license. See the [Hong Kong Observatory calendar](https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf) for an independent calendar reference.
+
+## Glama MCP Directory
+
+Listed on [Glama MCP Servers](https://glama.ai/mcp/servers/iambobbyxu/fourthpillar-bazi-mcp), where you can browse the tool schemas, inspect quality checks, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![fourthpillar-bazi-mcp MCP server](https://glama.ai/mcp/servers/iambobbyxu/fourthpillar-bazi-mcp/badges/card.svg)](https://glama.ai/mcp/servers/iambobbyxu/fourthpillar-bazi-mcp)
